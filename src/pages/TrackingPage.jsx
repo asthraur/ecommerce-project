@@ -4,6 +4,7 @@ import './TrackingPage.css'
 export function TrackingPage() {
     return (
         <>
+            <title>Tracking</title>
             <Header />
             <div className="tracking-page">
                 <div className="order-tracking">
