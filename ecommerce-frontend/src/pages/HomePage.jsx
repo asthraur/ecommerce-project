@@ -5,6 +5,14 @@ import CheckmarkIcon from '../assets/images/icons/checkmark.png';
 import { products } from '../data/products.js'
 
 export function HomePage() {
+
+    fetch('http://localhost:3000/api/products')
+        .then((response) => {
+            return response.json()
+        }).then((data) => {
+            console.log(data);
+        });
+
     return (
         <>
             <link rel="icon" type="image/svg+xml" to="home-favicon.png" />
@@ -15,8 +23,8 @@ export function HomePage() {
                 <div className="products-grid">
                     {products.map((product) => {
                         return (
-                            <div 
-                                key={product.id} 
+                            <div
+                                key={product.id}
                                 className="product-container"
                             >
                                 <div className="product-image-container">
@@ -68,7 +76,7 @@ export function HomePage() {
                             </div>
                         );
                     })}
-                    
+
                 </div>
             </div>
         </>
