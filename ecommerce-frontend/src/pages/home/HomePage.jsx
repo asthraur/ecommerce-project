@@ -1,3 +1,4 @@
+import { useSearchParams } from 'react-router';
 import axios from 'axios';
 import { useEffect, useState } from 'react';
 import { Header } from '../../components/Header';
@@ -7,16 +8,24 @@ import './HomePage.css'
 
 export function HomePage({ cart, loadCart }) {
 
+    const [searchParams] = useSearchParams();
+    const searchText = searchParams.get('search');
+
     const [products, setProducts] = useState([]);
 
     useEffect(() => {
         const fetchHomeData = async () => {
-            const response = await axios.get('/api/products')
+            let response;
+            if(searchText){
+                response = await axios.get(`/api/products?search=${searchText}`)
+            } else{
+                response = await axios.get('/api/products')
+            }
             setProducts(response.data);
         }
 
         fetchHomeData();
-    }, [])
+    }, [searchText])
 
     return (
         <>
