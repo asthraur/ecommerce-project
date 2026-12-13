@@ -4,14 +4,11 @@ import CartIcon from '../assets/images/icons/cart-icon.png'
 import SearchIcon from '../assets/images/icons/checkout-lock-icon.png'
 import LogoWhite from '../assets/images/logo-white.png'
 import MobileLogoWhite from '../assets/images/mobile-logo-white.png'
+import { quantity } from '../utils/quantity';
 
 export function Header({ cart }) {
 
-    let totalQuantity = 0;
-
-    cart.forEach((cartItem) => {
-        totalQuantity += cartItem.quantity;
-    })
+    quantity(cart);
 
     return (
         <div className="header">
@@ -40,7 +37,7 @@ export function Header({ cart }) {
 
                 <NavLink className="cart-link header-link" to="/checkout">
                     <img className="cart-icon" src={CartIcon} />
-                    <div className="cart-quantity">{totalQuantity}</div>
+                    <div className="cart-quantity">{quantity(cart)}</div>
                     <div className="cart-text">Cart</div>
                 </NavLink>
             </div>
