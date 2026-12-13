@@ -8,9 +8,9 @@ import { TrackingPage } from './pages/TrackingPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import './App.css'
 
-
 function App() {
 
+  window.axios = axios;
   const [cart, setCart] = useState([]);
 
   const loadCart = async () => {
