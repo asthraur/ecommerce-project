@@ -1,12 +1,19 @@
-# React + Vite
+This is an ecommerce-website I did alongside the [SuperSimpleDev react course](https://courses.supersimple.dev/courses/react). The products displayed on it are the miniature art dolls by [Peng Peng Bears](https://de.pinterest.com/pengpengbears/). I think they are really amazing and chose them to make this mock-website more fun to look at.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Choose the bear you like from the homepage (can be an elephant or hedgehog too). You can directly add them to the cart or pick a quantity first and then add them to the cart.
 
-Currently, two official plugins are available:
+![alt text](images/homepage.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+View your cart by clicking the cart in the top right corner of the page. All of your peng peng bears are listed here. You can choose an individual delivery option for each of them or just leave the default free shipping. Check your total price in the payment summary and place your order.
 
-## Expanding the ESLint configuration
+![alt text](images/checkout.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You can Access the orders you've placed by clicking "orders" in the top menu. The page also automatically redirects you there after the order is initially placed. Besides an order summary, the orders-tab provides you with a button to track you packages.
+
+![alt text](images/orders.png)
+
+Clicking the "Track Package" button leads you to a status update page for the selected item. Each item will progress from "preparing" to "shipped" and finally "delivered" by the arrival date that's indicated at the top.
+
+![alt text](images/tracking.png)
+
+I hope you have as much fun pretending to buy these bears as I had making this!

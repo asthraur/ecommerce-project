@@ -12,15 +12,15 @@ describe('Product component', () => {
 
     beforeEach(() => {
         product = {
-            id: "e43638ce-6aa0-4b85-b27f-e1d07eb678c6",
-            image: "images/products/athletic-cotton-socks-6-pairs.jpg",
-            name: "Black and Gray Athletic Cotton Socks - 6 Pairs",
-            rating: {
-                stars: 4.5,
-                count: 87
+            "id": "e43638ce-6aa0-4b85-b27f-e1d07eb678c6",
+            "image": "images/products/green-elephant.jpg",
+            "name": "Green Elephant with Scarf and Pointy Hat",
+            "rating": {
+                "stars": 4.5,
+                "count": 87
             },
-            priceCents: 1090,
-            keywords: ["socks", "sports", "apparel"]
+            "priceCents": 1090,
+            "keywords": ["single", "green", "elephant", "hat", "scarf"]
         };
 
         loadCart = vi.fn();
@@ -31,7 +31,7 @@ describe('Product component', () => {
         render(<Product product={product} loadCart={loadCart} />);
 
         expect(
-            screen.getByText('Black and Gray Athletic Cotton Socks - 6 Pairs')
+            screen.getByText('Green Elephant with Scarf and Pointy Hat')
         ).toBeInTheDocument();
 
         expect(
@@ -40,7 +40,7 @@ describe('Product component', () => {
 
         expect(
             screen.getByTestId('product-image')
-        ).toHaveAttribute('src', 'images/products/athletic-cotton-socks-6-pairs.jpg');
+        ).toHaveAttribute('src', 'images/products/green-elephant.jpg');
 
         expect(
             screen.getByTestId('product-rating-stars')

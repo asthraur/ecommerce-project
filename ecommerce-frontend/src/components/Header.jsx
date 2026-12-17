@@ -1,7 +1,7 @@
 import { NavLink, useNavigate, useSearchParams } from 'react-router';
 import './Header.css';
 import CartIcon from '../assets/images/icons/cart-icon.png'
-import SearchIcon from '../assets/images/icons/checkout-lock-icon.png'
+import SearchIcon from '../assets/images/icons/search-icon.png'
 import LogoWhite from '../assets/images/logo-white.png'
 import MobileLogoWhite from '../assets/images/mobile-logo-white.png'
 import { quantity } from '../utils/quantity';

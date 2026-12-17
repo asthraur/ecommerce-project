@@ -1,12 +1,20 @@
+:root{
+  --antique-gold: rgb(168, 123, 55);
+  --ballet-blush: rgb(208, 165, 175);
+  --smoky-mauve: rgb(121, 100, 109);
+  --flaming-amber: rgb(245, 153, 50);
+  --burnt-carmine: rgb(191, 53, 40);
+  --porcelain-veil: rgb(226, 207, 200);
+  --tarnished-silver: rgb(151, 146, 143);
+  --midnight-ash: rgb(25, 25, 25);
+}
+
 body {
-  font-family: Roboto, Arial;
-  color: rgb(33, 33, 33);
-  /* The <body> element has a default margin of 8px
-     on all sides. This removes the default margins. */
+  font-family: Candara;
+  color: var(--midnight-ash);
   margin: 0;
 }
 
-/* Remove the default margins of <p> elements. */
 p {
   margin: 0;
 }
@@ -23,52 +31,48 @@ select {
 input,
 select,
 button {
-  font-family: Roboto, Arial;
+  font-family: Candara;
 }
 
 .button-primary {
-  color: rgb(255, 255, 255);
-  background-color: rgb(25, 135, 84);
+  color: white;
+  background-color: var(--smoky-mauve);
   border: 1px solid transparent;
   border-radius: 5px;
   cursor: pointer;
-  box-shadow: 0 2px 5px rgba(220, 220, 220, 0.5);
+  box-shadow: 0 2px 5px var(--tarnished-silver);
 }
 
 .button-primary:hover {
-  background-color: rgba(25, 135, 84, 0.75);
+  background-color: var(--ballet-blush);
   border: 1px solid transparent;
 }
 
 .button-primary:active {
-  background: rgba(25, 135, 84, 0.5);
+  background: var(--porcelain-veil);
   border-color: transparent;
   box-shadow: none;
 }
 
 .button-secondary {
-  color: rgb(33, 33, 33);
+  color: var(--midnight-ash);
   background: white;
-  border: 1px solid rgb(200, 200, 200);
+  border: 1px solid var(--midnight-ash);
   border-radius: 5px;
   cursor: pointer;
-  box-shadow: 0 2px 5px rgba(220, 220, 220, 0.2);
+  box-shadow: 0 2px 5px var(--tarnished-silver);
 }
 
 .button-secondary:hover {
-  background-color: rgb(250, 250, 250);
+  background-color: var(--tarnished-silver);
+  color: white;
 }
 
 .button-secondary:active {
-  background-color: rgb(240, 240, 240);
+  background-color: var(--ballet-blush);
   box-shadow: none;
 }
 
-/* These styles will limit text to 2 lines. Anything
-   beyond 2 lines will be replaced with "..."
-   You can find this code by using an A.I. tool or by
-   searching in Google.
-   https://css-tricks.com/almanac/properties/l/line-clamp/ */
 .limit-text-to-2-lines {
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -77,7 +81,7 @@ button {
 }
 
 .link-primary {
-  color: rgb(25, 135, 84);
+  color: var(--smoky-mauve);
   cursor: pointer;
 }
 
@@ -89,19 +93,18 @@ button {
   opacity: 0.5;
 }
 
-/* Styles for dropdown selectors. */
 select {
-  color: rgb(33, 33, 33);
-  background-color: rgb(255, 255, 255);
-  border: 1px solid rgb(200, 200, 200);
+  color: var(--midnight-ash);
+  background-color: var(--ballet-blush);
+  border: 1px solid var(--smoky-mauve);
   border-radius: 5px;
   padding: 3px 5px;
   font-size: 15px;
   cursor: pointer;
-  box-shadow: 0 1px 3px rgba(200, 200, 200, 0.2);
+  box-shadow: 0 1px 3px var(--tarnished-silver);
 }
 
 select:focus,
 input:focus {
-  outline: 2px solid rgb(25, 135, 84);
+  outline: 1px solid var(--tarnished-silver);
 }

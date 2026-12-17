@@ -27,8 +27,8 @@
 }
 
 .checkout-header .logo {
-  height: 26px;
-  margin-top: 0px;
+  height: 36px;
+  margin-top: 30px;
 }
 
 .checkout-header .mobile-logo {
@@ -67,7 +67,7 @@
 }
 
 .checkout-header .return-to-home-link {
-  color: rgb(25, 135, 84);
+  color: var(--smoky-mauve);
 
   text-decoration: none;
   cursor: pointer;

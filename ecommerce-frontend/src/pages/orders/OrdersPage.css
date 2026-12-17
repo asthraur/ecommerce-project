@@ -26,8 +26,8 @@
 }
 
 .orders-page .order-header {
-  background-color: rgb(255, 255, 255);
-  border: 1px solid rgb(222, 222, 222);
+  background-color: var(--ballet-blush);
+  border: 1px solid (--ballet-blush);
 
   display: flex;
   align-items: center;
@@ -87,7 +87,7 @@
 
 .orders-page .order-details-grid {
   padding: 40px 25px;
-  border: 1px solid rgb(222, 222, 222);
+  border: 1px solid var(--porcelain-veil);
   border-top: none;
   border-bottom-left-radius: 5px;
   border-bottom-right-radius: 5px;
