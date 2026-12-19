@@ -1,8 +1,9 @@
 import axios from "axios";
-import { useNavigate } from "react-router";
+import { useNavigate, useLocation } from "react-router";
 import { formatMoney } from "../../utils/money";
 
-export function PaymentSummary({paymentSummary, loadCart}) {
+export function PaymentSummary({ paymentSummary, loadCart }) {
+    const location = useLocation();
     const navigate = useNavigate();
     const createOrder = async () => {
         await axios.post('/api/orders/');
@@ -18,41 +19,61 @@ export function PaymentSummary({paymentSummary, loadCart}) {
 
             {paymentSummary && (
                 <>
-                    <div className="payment-summary-row">
+                    <div
+                        className="payment-summary-row"
+                        data-testid="product-cost-row"
+                    >
                         <div>Items ({paymentSummary.totalItems}):</div>
                         <div className="payment-summary-money"
                         >{formatMoney(paymentSummary.productCostCents)}</div>
                     </div>
 
-                    <div className="payment-summary-row">
+                    <div
+                        className="payment-summary-row"
+                        data-testid="shipping-cost-row"
+                    >
                         <div>Shipping &amp; handling:</div>
                         <div className="payment-summary-money"
                         >{formatMoney(paymentSummary.shippingCostCents)}</div>
                     </div>
 
-                    <div className="payment-summary-row subtotal-row">
+                    <div
+                        className="payment-summary-row subtotal-row"
+                        data-testid="total-before-tax-cost-row"
+                    >
                         <div>Total before tax:</div>
                         <div className="payment-summary-money"
                         >{formatMoney(paymentSummary.totalCostBeforeTaxCents)}</div>
                     </div>
 
-                    <div className="payment-summary-row">
+                    <div
+                        className="payment-summary-row"
+                        data-testid="tax-cost-row"
+                    >
                         <div>Estimated tax (10%):</div>
                         <div className="payment-summary-money"
                         >{formatMoney(paymentSummary.taxCents)}</div>
                     </div>
 
-                    <div className="payment-summary-row total-row">
+                    <div
+                        className="payment-summary-row total-row"
+                        data-testid="total-cost-row"
+                    >
                         <div>Order total:</div>
                         <div className="payment-summary-money"
                         >{formatMoney(paymentSummary.totalCostCents)}</div>
                     </div>
 
-                    <button 
+                    <button
                         className="place-order-button button-primary"
+                        data-testid="place-order-button"
                         onClick={createOrder}>
                         Place your order
                     </button>
+                    <div
+                        data-testid="url-path"
+                        hidden
+                    >{location.pathname}</div>
                 </>
             )}
 

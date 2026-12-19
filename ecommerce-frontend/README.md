@@ -1,3 +1,5 @@
+![alt text](src\assets\images\logo.png)
+
 This is an ecommerce-website I did alongside the [SuperSimpleDev react course](https://courses.supersimple.dev/courses/react). The products displayed on it are the miniature art dolls by [Peng Peng Bears](https://de.pinterest.com/pengpengbears/). I think they are really amazing and chose them to make this mock-website more fun to look at.
 
 Choose the bear you like from the homepage (can be an elephant or hedgehog too). You can directly add them to the cart or pick a quantity first and then add them to the cart.

@@ -29,7 +29,7 @@ export function TrackingPage({ cart }) {
         })
 
     const totalDeliveryTimeMs = orderProduct.estimatedDeliveryTimeMs - order.orderTimeMs;
-    const timePassedMS = totalDeliveryTimeMs * 0.3;
+    const timePassedMS = dayjs().valueOf() - order.orderTimeMs;
     let deliveryPercent = (timePassedMS/totalDeliveryTimeMs) * 100;
     let deliveryDateString = "Arriving on "
     
