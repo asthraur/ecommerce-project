@@ -1,4 +1,4 @@
-![alt text](images/logo.png)
+![alt text](images/logo-white.png)
 
 This is an ecommerce-website I did alongside the [SuperSimpleDev react course](https://courses.supersimple.dev/courses/react). The products displayed on it are the miniature art dolls by [Peng Peng Bears](https://de.pinterest.com/pengpengbears/). I think they are really amazing and chose them to make this mock-website more fun to look at.
 
